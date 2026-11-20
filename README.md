@@ -1,5 +1,7 @@
 # SRT overlap check
 
+**[Check an SRT in your browser](https://srt-micro-overlap-repair.krisco65.chatgpt.site)** to see the affected cue numbers and decide whether to adjust them by hand. The free browser check processes the file on your device. For eligible 1–4 ms overlaps, it also shows an optional $12 offline batch repair tool.
+
 **[Download the free scanner ZIP](https://github.com/krisco65/srt-overlap-check/releases/download/v1.0.1/srt-overlap-check-v1.0.1.zip)** · [Checksums and release notes](https://github.com/krisco65/srt-overlap-check/releases/tag/v1.0.1)
 
 A small, free, read-only command-line scanner for **adjacent cue overlaps in numbered UTF-8 SRT files**. It prints cue IDs and the overlap in milliseconds as JSON. It does not print subtitle dialogue or filenames, upload files, repair timings, or overwrite originals.
