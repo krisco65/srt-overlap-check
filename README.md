@@ -1,6 +1,6 @@
 # SRT overlap check
 
-**[Check an SRT in your browser](https://srt-micro-overlap-repair.krisco65.chatgpt.site)** to see the affected cue numbers and decide whether to adjust them by hand. The free browser check processes the file on your device. For eligible 1–4 ms overlaps, it also shows an optional $12 offline batch repair tool.
+**[Check an SRT in your browser](https://srt-micro-overlap-repair.krisco65.chatgpt.site/#free-scan)** to see the affected cue numbers and decide whether to adjust them by hand. The free browser check processes the file on your device. For eligible 1–4 ms overlaps, it also shows an optional $12 offline batch repair tool.
 
 **[Download the free scanner ZIP](https://github.com/krisco65/srt-overlap-check/releases/download/v1.0.1/srt-overlap-check-v1.0.1.zip)** · [Checksums and release notes](https://github.com/krisco65/srt-overlap-check/releases/tag/v1.0.1)
 
@@ -79,7 +79,7 @@ The scanner itself has no network code and opens inputs read-only. Your terminal
 
 Review the timing in your subtitle editor. [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) is a free, more comprehensive alternative with editing and batch capabilities. This small scanner is useful when you only want a local, scriptable overlap report.
 
-For a different workflow, I also sell **[SRT Micro-Overlap Repair — $12 one-time](https://krisco65.gumroad.com/l/srt-micro-overlap-repair)**: an offline browser utility with a review screen, batch repaired copies and CSV/JSON SHA-256 receipts. It proposes only 1–4ms end-time trims; files with larger, nested or same-start overlaps stay manual-review only. It is not a general subtitle editor or a compliance guarantee. You can [view the demonstration](https://srt-micro-overlap-repair.krisco65.chatgpt.site).
+For a different workflow, I also sell **[SRT Micro-Overlap Repair — $12 one-time](https://krisco65.gumroad.com/l/srt-micro-overlap-repair?utm_source=github&utm_medium=readme&utm_campaign=srt_micro_overlap)**: an offline browser utility with a review screen, batch repaired copies and CSV/JSON SHA-256 receipts. It proposes only 1–4ms end-time trims; files with larger, nested or same-start overlaps stay manual-review only. It is not a general subtitle editor or a compliance guarantee. You can [view the demonstration](https://srt-micro-overlap-repair.krisco65.chatgpt.site).
 
 The paid GUI is separate software with its own license; the MIT license here does not grant rights to redistribute that paid package. No purchase is needed to use, modify or redistribute this scanner under MIT.
 

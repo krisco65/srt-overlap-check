@@ -89,6 +89,6 @@ The [README](README.md#scope-and-limits) describes all supported input limits. A
 
 ## Optional batch repair with review and receipts
 
-I also sell [SRT Micro-Overlap Repair for $12 one-time](https://krisco65.gumroad.com/l/srt-micro-overlap-repair), a separate offline browser tool. It proposes reviewed 1–4ms end-time trims, downloads repaired copies, and includes CSV/JSON SHA-256 receipts. Files with same-start, nested or larger overlaps remain manual-review only, with no repairs applied to that file. It is not an audio-sync or compliance tool.
+I also sell [SRT Micro-Overlap Repair for $12 one-time](https://krisco65.gumroad.com/l/srt-micro-overlap-repair?utm_source=github&utm_medium=troubleshooting_guide&utm_campaign=srt_micro_overlap), a separate offline browser tool. It proposes reviewed 1–4ms end-time trims, downloads repaired copies, and includes CSV/JSON SHA-256 receipts. Files with same-start, nested or larger overlaps remain manual-review only, with no repairs applied to that file. It is not an audio-sync or compliance tool.
 
 [View the demonstration](https://srt-micro-overlap-repair.krisco65.chatgpt.site) to see the workflow. The free scanner and manual workflow remain available without a purchase. The paid tool has a separate license.

@@ -37,6 +37,6 @@ For broader independent validation, [Subtitle Edit's current command-line docume
 
 ## When a narrow repair tool is relevant
 
-If the file parses correctly and your reviewed issue is specifically a 1–4ms end-time overlap, [SRT Micro-Overlap Repair](https://krisco65.gumroad.com/l/srt-micro-overlap-repair) offers an optional $12 offline GUI for reviewed batch copies and CSV/JSON SHA-256 receipts. Larger, nested or same-start overlaps make the entire file manual-review only. It does not repair incomplete imports, reconstruct missing captions, merge simultaneous speakers or certify Final Cut compatibility.
+If the file parses correctly and your reviewed issue is specifically a 1–4ms end-time overlap, [SRT Micro-Overlap Repair](https://krisco65.gumroad.com/l/srt-micro-overlap-repair?utm_source=github&utm_medium=final_cut_guide&utm_campaign=srt_micro_overlap) offers an optional $12 offline GUI for reviewed batch copies and CSV/JSON SHA-256 receipts. Larger, nested or same-start overlaps make the entire file manual-review only. It does not repair incomplete imports, reconstruct missing captions, merge simultaneous speakers or certify Final Cut compatibility.
 
-You can [use the free browser check](https://srt-micro-overlap-repair.krisco65.chatgpt.site) before considering the paid workflow. If Final Cut's built-in command already meets your needs, no separate purchase is necessary.
+You can [use the free browser check](https://srt-micro-overlap-repair.krisco65.chatgpt.site/#free-scan) before considering the paid workflow. If Final Cut's built-in command already meets your needs, no separate purchase is necessary.
