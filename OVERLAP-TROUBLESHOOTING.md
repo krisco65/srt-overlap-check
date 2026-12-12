@@ -4,6 +4,17 @@ An overlap means one cue ends after the next cue starts. First establish whether
 
 ## Find the boundary without changing your subtitles
 
+[Check one SRT in your browser for free](https://srt-micro-overlap-repair.krisco65.chatgpt.site/#free-scan). Choose a numbered UTF-8 file or select **Try the 1 ms example**. The scan runs on your device and leaves your file unchanged.
+
+| Browser result | What to do next |
+| --- | --- |
+| No adjacent overlaps detected | Skip overlap repair. If captions are missing, [check the import separately](https://github.com/krisco65/srt-overlap-check/blob/main/FINAL-CUT-SRT-PARTIAL-IMPORT.md). |
+| Small boundary overlaps found | For one or two mistakes, [edit a copy by hand](#free-manual-workflow). For repeated trims across files, [see the batch option](#optional-batch-repair-with-review-and-receipts). |
+| Manual review needed | Review this file in your editor. The batch tool skips the whole file, even if some other overlaps are small. |
+| File could not be checked | [Check the input error](#if-the-scanner-rejects-a-file) before deciding whether a repair would help. |
+
+### Check with Python instead
+
 From the scanner folder, run:
 
 ```sh
@@ -91,4 +102,4 @@ The [README](README.md#scope-and-limits) describes all supported input limits. A
 
 I also sell [SRT Micro-Overlap Repair for $12 one-time](https://krisco65.gumroad.com/l/srt-micro-overlap-repair?utm_source=github&utm_medium=troubleshooting_guide&utm_campaign=srt_micro_overlap), a separate offline browser tool. It proposes reviewed 1–4ms end-time trims, downloads repaired copies, and includes CSV/JSON SHA-256 receipts. Files with same-start, nested or larger overlaps remain manual-review only, with no repairs applied to that file. It is not an audio-sync or compliance tool.
 
-[View the demonstration](https://srt-micro-overlap-repair.krisco65.chatgpt.site) to see the workflow. The free scanner and manual workflow remain available without a purchase. The paid tool has a separate license.
+[Open the 32-second walkthrough](https://srt-micro-overlap-repair.krisco65.chatgpt.site/#repair-walkthrough) and select **Watch a 4 ms repair**. The earlier cue ends exactly when the next starts. If your delivery requires a gap, you’ll still need to set that spacing in your editor. The free scanner and manual workflow remain available without a purchase. The paid tool has a separate license.
