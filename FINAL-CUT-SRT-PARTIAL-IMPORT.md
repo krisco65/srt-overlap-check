@@ -8,7 +8,15 @@ Apple's documentation distinguishes SRT overlap warnings from invalid-character 
 
 Keep the original SRT and work on a copy. Note where the imported captions stop, then compare that point with the remaining cues in the source. A later cue in the source is a reason to investigate missing content; it is not proof of a specific parser defect.
 
-For a local structural check, download the [free SRT overlap scanner v1.0.1](https://github.com/krisco65/srt-overlap-check/releases/tag/v1.0.1), extract it, and run:
+**[Check one SRT in your browser for free](https://srt-micro-overlap-repair.krisco65.chatgpt.site/#free-scan)**. Choose **Try the 1 ms example** to see the result before opening your own file. The checker reads one numbered UTF-8 SRT locally (up to 2 MiB and 10,000 cues). It leaves the file unchanged.
+
+- **No adjacent overlaps detected** means you can skip overlap repair. If captions are missing, check the source near the cutoff.
+- **Small boundary overlaps found** means you can review each pair. For one accidental overlap, move the earlier end back to the next start if your delivery rules allow touching captions.
+- **Manual review needed** means the offline tool will skip repairs for the whole file, even if some overlaps are only 1 ms.
+
+### If you prefer a command-line report
+
+Download the [free SRT overlap scanner v1.0.1](https://github.com/krisco65/srt-overlap-check/releases/tag/v1.0.1), extract it, and run:
 
 ```sh
 python3 -B srt_overlap_check.py -- "captions.srt"
